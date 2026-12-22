@@ -1,0 +1,13 @@
+# Git ignore
+.vs/
+.local/
+_*.bat
+_*.cmd
+_*.sh
+_*.ps1
+*.pem
+*.pfx
+*.p12
+*.cer
+*.crt
+*.zip
